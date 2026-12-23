@@ -220,6 +220,17 @@ The master orchestration prompt is the controlling project prompt and is preserv
 
 `docs/orchestration/master-orchestration-prompt.md`
 
+## Transparency note: KNOWN_ANSWERS.csv
+
+`KNOWN_ANSWERS.csv` is absent from `main`. It appears only on the two ablation-evidence branches,
+`ablation-evidence-a1-a8-c01-c54` and `ablation-evidence-a02r-c40r-c24v3`, at the same path on each branch.
+
+`experiments/framework-ablation/controls/N17/C49R/scorer/KNOWN_ANSWERS.csv`
+
+This small scoring key contains a handful of question-and-answer rows, including the `ESCALATE` count, in columns `q`, `answer` and `source`.
+It was used after the fact to score framework ablation controls.
+It is not a blind holdout set. The case results on `main` should not be read as a blind holdout evaluation.
+
 ## Copyright
 
 Copyright © 2026 Mark Ciganovic. All rights reserved. See [`COPYRIGHT.md`](COPYRIGHT.md).
